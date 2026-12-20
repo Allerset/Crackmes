@@ -6,7 +6,7 @@ A collection of CrackMe challenges written in C for reverse engineering practice
 
 | # | Challenge | Difficulty | Goal | Concepts |
 | :--- | :--- | :--- | :--- | :--- |
-| 01 | **Password** | Easy | Find the hardcoded password (`fsociety`) | String Comparison (`strcmp`), Stack Strings |
+| 01 | **Password** | Easy | Find the hardcoded password | String Comparison (`strcmp`), Stack Strings |
 | 02 | **KeygenMe** | Medium | Reverse the algorithm and write your own keygen | System ID, Bitwise XOR, WinAPI |
 | 03 | **TrialDay** | Medium | Bypass the expired 30-day trial limitation | Windows Registry, Time Check, HWID XOR |
 
